@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1797603936861,
+      "tag": "0000_wise_wendell_rand",
+      "breakpoints": true
+    }
+  ]
+}
